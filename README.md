@@ -1,6 +1,6 @@
 # Skibidi Toilet: Metal Wars
 
-A 2D game prototype built with **C#**, **.NET 10**, and **MonoGame**.
+A 2D game prototype built with **C#**, **.NET 11**, and **MonoGame**.
 
 ## Features in the first prototype
 - Five selectable factions: Cameramen, Speakermen, TV Men, Skibidi Toilets, and Astro Toilets.
@@ -9,7 +9,7 @@ A 2D game prototype built with **C#**, **.NET 10**, and **MonoGame**.
 - Keyboard controls and a dark neon UI.
 
 ## Requirements
-- .NET 10 SDK
+- .NET 11 SDK
 - A desktop platform supported by MonoGame
 
 ## Run
